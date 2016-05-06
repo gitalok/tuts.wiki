@@ -9,12 +9,10 @@
 6. If you had a file with millions of integers (ex. IP addresses), how would you created another file that has all of those integers in ascending order? (After they answer) Now, let's assume you can't fit the entire original file in memory, how would you do it?
 7. Explain how using a browser to render "http://google.com" works? How does the response get back to the client?
 8. How does that differ if it's a RESTful API, like:  https://api.twitter.com
-* Lots of interesting topics here:
-* Stateful vs. stateless
-* HTTP vs. HTTPS
-* JSON vs. XML
-* SOAP vs. REST
-8. Describe how you solve the following
+  - Stateful vs. stateless
+  - HTTP vs. HTTPS
+  - JSON vs. XML
+  - SOAP vs. REST
 9. Given a list of unsorted integers in a file, sort them and output to a new file. Ask about the sorting algorithm used, the time complexity, the memory, etc etc. Now, assume the input file doesn't fit into memory, how would that change your solution?
 10. Explain what happens when you type URL in browser or hit "enter' on curl command 
 11. Ask about Agile experience - understanding is important
