@@ -27,6 +27,7 @@
 19. How do you maintain your architectural vision while in an Agile environment?
 
 **Java**
+
 20. What is the difference b/w ArrayList and LinkedList
 21. What is a SQL statement to join two tables X and Y ...
 22. What is an immutable object
