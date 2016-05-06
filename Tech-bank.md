@@ -26,4 +26,24 @@
 18. When you are asked to “architect” a system – say photo album app – what does that mean to you? What tasks do you perform? What would be your deliverables? How would you interact with engineers?
 19. How do you maintain your architectural vision while in an Agile environment?
 
+**Java**
+20. What is the difference b/w ArrayList and LinkedList
+21. What is a SQL statement to join two tables X and Y ...
+22. What is an immutable object
+23. How do you create immutable object
+24. What is Singleton design pattern
+25. Say you design a game and it has a CandyStore class to get candies from. How will you make sure that there is only one CandyStore instance used in your program
+26. Can a method with a 'static' qualifier call a member that is non-static
+27. What was the test strategy for the last program you wrote
+28. REST vs. SOAP
+29. How have you deployed software?
+30. What new technology/software, etc. are you following or contributing to? (looking for engagement)>
+31. What is strategy design pattern?
+32. Final/Finally/Finalize - describe the differences.
+33. What is a class method
+34. What is a 'static' qualifier used for
+35. When do you use the 'abstract' class modifier
+36. Which version of Java are you using at work.
+37. <Spring> List and describe different bean scopes; which is the default (prototype)?
+38. Is the declaration String x = "TEST" the same as String x = new String()
 
