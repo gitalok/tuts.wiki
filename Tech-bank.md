@@ -47,4 +47,18 @@
 36. Which version of Java are you using at work.
 37. <Spring> List and describe different bean scopes; which is the default (prototype)?
 38. Is the declaration String x = "TEST" the same as String x = new String()
+39. What scripting language do you know?
+40. How data will between two different domains. What problem will you face and how will you resolve it.
+41. How will design a page where there are more than hundreds records (Rows) on page. How will you look into the performance issues in it. How will you rectify it.
+42. How will you add transaction page in Marketing page(Static page)
+43. Difference between interface and abstract class
+44. you have 3*3 sorted matrix. How will you find one number in shortest way. What is it complexity.
+You have sorted data in one row. How will you find the one number and how many times it is preent in shortest way.
+45. Why java is platform independent.
+46. Threading questions
+47. Transient variable
+48. Access modifiers.
+49. Serialization
+
+
 
