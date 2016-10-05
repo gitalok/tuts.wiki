@@ -1,3 +1,5 @@
+# RELATIONAL
+
 **Atomicity** requires that each transaction be "all or nothing": if one part of the transaction fails, then the entire transaction fails, and the database state is left unchanged. An atomic system must guarantee atomicity in each and every situation, including power failures, errors, and crashes.
 
 **Consistency** in database systems refers to the requirement that any given database transaction must change affected data only in allowed ways. The consistency property ensures that any transaction will bring the database from one valid state to another. Any data written to the database must be valid according to all defined rules, including constraints, cascades, triggers, and any combination thereof.  Your databases will never see a partially completed transaction. This is true even if your application fails while there are in-progress transactions. If the application or system fails, then either all of the database changes appear when the application next runs, or none of them appear.
@@ -6,3 +8,4 @@
 
 **Durability** Once committed to your databases, your modifications will persist even in the event of an application or system failure. Note that like isolation, your durability guarantee can be relaxed.  To defend against power loss, transactions (or their effects) must be recorded in a non-volatile memory.
 
+# NOSQL
