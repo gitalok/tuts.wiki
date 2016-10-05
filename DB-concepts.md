@@ -20,3 +20,5 @@ Using the $isolated operator, a write operation that affects multiple documents 
 An isolated write operation does not provide “all-or-nothing” atomicity. That is, an error during the write operation does not roll back all its changes that preceded the error.
 
 **Isolation** Read uncommitted is the default isolation level and applies to mongod standalone instances as well as to replica sets and sharded clusters.
+
+**Durability** For a single mongod server, a write operation is considered durable when it has been written to the server’s journal file. For a replica set, a write operation is considerable durable once the write operation is durable on a majority of voting nodes in the replica set; i.e. written to a majority of voting nodes’ journal files.
